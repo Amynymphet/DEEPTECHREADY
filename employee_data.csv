@@ -1,0 +1,128 @@
+Employee_ID,Name,Age,Department,Salary,Years_of_Experience,Performance_Score
+1027,James Anderson,36.0,sales,76616.0,,3.0
+1112,Maria Martin,36.0,Marketing,90236.0,13.0,1.0
+1082,Jane Smith,,Sales,119290.0,4.0,4.0
+1056,Barbara Robinson,31.0,Marketing,122505.0,7.0,4.0
+1045,David Wilson,35.0,MARKETING,50539.0,10.0,1.0
+1097,Richard Clark,56.0,MARKETING,101835.0,32.0,5.0
+1081,John Doe,38.0,Data Science,48436.0,17.0,4.0
+1042,Jane Smith,,Data Science,74299.0,6.0,3.0
+1115,David Martinez,34.0,Marketing,110726.0,9.0,2.0
+1063,Michael Brown,44.0,Engineering,68328.0,21.0,1.0
+1046,Sarah Martinez,38.0,sales,98351.0,17.0,5.0
+1005,David Wilson,40.0,Marketing,53680.0,18.0,3.0
+1019,Joseph Lewis,42.0,,105713.0,20.0,4.0
+1096,Barbara Robinson,58.0,Sales,,33.0,5.0
+1037,Richard Clark,30.0,Sales,111690.0,5.0,4.0
+1095,David Martinez,45.0,Marketing,119543.0,21.0,1.0
+1020,Margaret Lee,54.0,sales,75306.0,33.0,5.0
+1046,Sarah Martinez,38.0,sales,98351.0,17.0,5.0
+1011,Robert Harris,45.0,Marketing,82504.0,24.0,3.0
+1041,John Doe,49.0,HR,57183.0,25.0,5.0
+1012,Maria Martin,24.0,sales,46802.0,3.0,5.0
+1099,Joseph Lewis,48.0,Data Science,101491.0,26.0,2.0
+1105,David Wilson,24.0,MARKETING,92202.0,2.0,3.0
+1078,Susan Rodriguez,,HR,51893.0,8.0,3.0
+1001,John Doe,50.0,MARKETING,56411.0,29.0,3.0
+1079,Joseph Lewis,45.0,sales,124909.0,20.0,4.0
+1069,Chris Jackson,46.0,Marketing,91214.0,21.0,1.0
+1070,Amanda White,50.0,Sales,131416.0,29.0,
+1013,William Thompson,43.0,HR,53155.0,22.0,4.0
+1043,Michael Brown,,Sales,57874.0,6.0,5.0
+1032,Maria Martin,30.0,Sales,88016.0,8.0,2.0
+1028,Taylor Thomas,24.0,Marketing,65932.0,3.0,1.0
+1025,David Wilson,49.0,HR,122371.0,25.0,3.0
+1094,Linda Garcia,44.0,Marketing,85764.0,23.0,5.0
+1111,Robert Harris,30.0,Data Science,45301.0,8.0,4.0
+1092,Maria Martin,55.0,HR,139660.0,31.0,5.0
+1016,Barbara Robinson,51.0,Data Science,350000.0,29.0,
+1077,Richard Clark,22.0,Engineering,62429.0,0.0,1.0
+1023,Michael Brown,46.0,HR,135735.0,24.0,2.0
+1048,Taylor Thomas,25.0,Sales,93354.0,1.0,1.0
+1065,David Wilson,37.0,HR,131831.0,15.0,
+1106,Sarah Martinez,,Sales,77635.0,0.0,
+1031,Robert Harris,42.0,HR,117694.0,18.0,2.0
+1084,Emily Davis,56.0,Marketing,50895.0,31.0,2.0
+1067,James Anderson,45.0,MARKETING,,,1.0
+1010,Amanda White,57.0,Marketing,56111.0,35.0,3.0
+1034,Linda Garcia,,sales,87642.0,2.0,2.0
+1066,Sarah Martinez,,sales,,17.0,1.0
+1026,Sarah Martinez,37.0,sales,47049.0,12.0,2.0
+1074,Linda Garcia,28.0,Marketing,,6.0,4.0
+1029,Chris Jackson,58.0,Engineering,74855.0,34.0,2.0
+1057,Richard Clark,57.0,sales,47869.0,32.0,2.0
+1100,Margaret Lee,56.0,,,31.0,2.0
+1054,Linda Garcia,47.0,HR,91975.0,23.0,1.0
+1006,Sarah Martinez,44.0,Data Science,129896.0,22.0,4.0
+1068,Taylor Thomas,47.0,,67399.0,25.0,4.0
+1098,Susan Rodriguez,43.0,sales,118744.0,21.0,2.0
+1040,Margaret Lee,41.0,Sales,104040.0,20.0,2.0
+1050,Amanda White,27.0,Data Science,83360.0,3.0,2.0
+1036,Barbara Robinson,35.0,Sales,96407.0,13.0,1.0
+1017,Richard Clark,59.0,sales,66918.0,37.0,2.0
+1071,Robert Harris,36.0,,,12.0,3.0
+1035,David Martinez,46.0,Sales,60151.0,25.0,3.0
+1085,David Wilson,54.0,sales,64738.0,,5.0
+1008,Taylor Thomas,32.0,Data Science,116295.0,10.0,1.0
+1044,Emily Davis,56.0,Marketing,77711.0,32.0,4.0
+1080,Margaret Lee,32.0,MARKETING,92333.0,7.0,1.0
+1119,Joseph Lewis,51.0,Marketing,130314.0,30.0,2.0
+1108,Taylor Thomas,47.0,HR,78828.0,25.0,1.0
+1009,Chris Jackson,45.0,MARKETING,133614.0,23.0,5.0
+1014,Linda Garcia,23.0,Engineering,118656.0,0.0,3.0
+1090,Amanda White,29.0,,84790.0,8.0,4.0
+1004,Emily Davis,42.0,MARKETING,128763.0,19.0,2.0
+1018,Susan Rodriguez,23.0,Sales,130981.0,0.0,3.0
+1039,Joseph Lewis,23.0,sales,51295.0,1.0,5.0
+1073,William Thompson,46.0,Sales,115091.0,25.0,1.0
+1113,William Thompson,36.0,HR,111235.0,14.0,5.0
+1007,James Anderson,,HR,128879.0,9.0,1.0
+1118,Susan Rodriguez,,Engineering,,3.0,3.0
+1110,Amanda White,48.0,sales,48420.0,,2.0
+1102,Jane Smith,56.0,sales,,35.0,3.0
+1055,David Martinez,55.0,MARKETING,66357.0,32.0,3.0
+1051,Robert Harris,,Sales,127018.0,0.0,5.0
+1086,Sarah Martinez,26.0,Engineering,-15000.0,2.0,5.0
+1047,James Anderson,57.0,Marketing,106267.0,32.0,5.0
+1117,Richard Clark,53.0,Marketing,51102.0,29.0,2.0
+1062,Jane Smith,35.0,Sales,83467.0,14.0,5.0
+1086,Sarah Martinez,26.0,Engineering,-15000.0,2.0,5.0
+1080,Margaret Lee,32.0,MARKETING,92333.0,7.0,1.0
+1101,John Doe,22.0,Engineering,88484.0,0.0,5.0
+1042,Jane Smith,,Data Science,74299.0,6.0,3.0
+1059,Joseph Lewis,52.0,HR,95108.0,28.0,5.0
+1091,Robert Harris,33.0,MARKETING,50600.0,8.0,3.0
+1049,Chris Jackson,23.0,sales,47557.0,0.0,4.0
+1089,Chris Jackson,30.0,Engineering,99045.0,5.0,1.0
+1109,Chris Jackson,35.0,Marketing,63711.0,11.0,2.0
+1058,Susan Rodriguez,35.0,Sales,106135.0,,1.0
+1076,Barbara Robinson,45.0,Engineering,64830.0,24.0,5.0
+1033,William Thompson,39.0,MARKETING,52400.0,17.0,2.0
+1120,Margaret Lee,58.0,MARKETING,,34.0,2.0
+1060,Margaret Lee,36.0,Sales,139179.0,14.0,4.0
+1064,Emily Davis,42.0,HR,136412.0,18.0,3.0
+1057,Richard Clark,57.0,sales,47869.0,32.0,2.0
+1038,Susan Rodriguez,47.0,Marketing,49499.0,25.0,2.0
+1030,Amanda White,28.0,MARKETING,,5.0,5.0
+1114,Linda Garcia,47.0,HR,99240.0,26.0,5.0
+1002,Jane Smith,36.0,MARKETING,47911.0,14.0,4.0
+1053,William Thompson,39.0,Engineering,113497.0,14.0,3.0
+1022,Jane Smith,43.0,HR,91843.0,19.0,4.0
+1003,Michael Brown,29.0,Data Science,112270.0,7.0,
+1024,Emily Davis,48.0,HR,,27.0,5.0
+1104,Emily Davis,35.0,Marketing,,,3.0
+1100,Margaret Lee,56.0,,,31.0,2.0
+1088,Taylor Thomas,28.0,HR,93404.0,5.0,4.0
+1116,Barbara Robinson,53.0,HR,55492.0,28.0,1.0
+1075,David Martinez,30.0,Sales,90525.0,8.0,
+1087,James Anderson,49.0,Data Science,94377.0,,3.0
+1083,Michael Brown,56.0,Sales,121213.0,31.0,3.0
+1082,Jane Smith,,Sales,119290.0,4.0,4.0
+1021,John Doe,33.0,HR,61646.0,8.0,5.0
+1061,John Doe,29.0,,135272.0,,1.0
+1072,Maria Martin,22.0,Sales,89064.0,0.0,3.0
+1107,James Anderson,26.0,Sales,108208.0,2.0,4.0
+1015,David Martinez,45.0,Engineering,84384.0,20.0,1.0
+1093,William Thompson,54.0,MARKETING,138179.0,29.0,4.0
+1052,Maria Martin,50.0,Marketing,47200.0,26.0,1.0
+1103,Michael Brown,58.0,sales,81212.0,33.0,
